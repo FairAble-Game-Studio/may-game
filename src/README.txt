@@ -1,0 +1,1 @@
+original-build/ is the original Vite production build of มาย v5 (ES module + separate assets, needs http). The root index.html is the standalone offline build made from it: JS and CSS inlined, Google Fonts removed, runs from file://.

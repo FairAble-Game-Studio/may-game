@@ -1,0 +1,25 @@
+{
+  "name": "มาย — เกมเอาชีวิตรอดโลกบล็อก 3D / My — 3D Blocky Voxel Survival",
+  "short_name": "มาย",
+  "description": "A first-person survival game in a blocky voxel world: gather, build and explore.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#142033",
+  "theme_color": "#142033",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
